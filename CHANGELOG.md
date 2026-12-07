@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.3](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([ba8010c](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/commit/ba8010ccece51d169095c62ebd0529e456310a83))
+* **deps:** Scheduled dependency updates ([ba8010c](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/commit/ba8010ccece51d169095c62ebd0529e456310a83))
+* **deps:** Scheduled dependency updates ([59fcc75](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/commit/59fcc758a76874592f09f6f7c8bdc6581f69c336))
+* **deps:** Scheduled dependency updates ([59fcc75](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/commit/59fcc758a76874592f09f6f7c8bdc6581f69c336))
+* **deps:** Scheduled dependency updates ([2764913](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/commit/2764913ece24db4e07c2f290aaffb8905305cce7))
+
 ## [1.0.2](https://github.com/RockefellerArchiveCenter/digitized_av_trigger/compare/v1.0.1...v1.0.2) (2026-11-02)
 
 
